@@ -1,6 +1,6 @@
 {
  "source": "https://huggingface.co/datasets/vaily/pair-lock-nsfw",
- "revision": "c747a3efae4ae1520efbe8e86d33b4053c221546",
+ "revision": "a98ae1bbddf57d9c846b687bb37a1e49e1c9182f",
  "games": {
   "a_modell": {
    "GAME.md": [
@@ -1305,25 +1305,13 @@
     6084,
     "57a2d609eeec823fdeb603f41f8b2671b85f52956b7002068a9d4ffc0b1be41f"
    ],
-   "icons/i_crop.png": [
-    67892,
-    "55fdd72a657aa65d1a82874a84e58c11a40a4f2e60cba4441ff2487112c55077"
-   ],
    "icons/i_envelope.png": [
     74257,
     "41a3f782b80afdc1eb6891bdfc0fd7c8bf72f7d86384ff2c3d57d1948be3455a"
    ],
-   "icons/i_keycard.png": [
-    72622,
-    "7831dcabfdcbbe248736389a66b4b6225378d8a262b1ba5b95af5f6bd0542344"
-   ],
    "icons/i_polaroid.png": [
     100885,
     "43a8ee76cc36d797058b44211ca8161b4e1af6bdaee3c3ec204dd997a373dc86"
-   ],
-   "icons/i_wristband.png": [
-    68725,
-    "81f4d822c72b787de892d670b9dbad8f0f0845abdbfbbec3edf6f0ead0b23bef"
    ],
    "images/beach_night.jpg": [
     218051,
@@ -1433,25 +1421,13 @@
     163854,
     "da0022a1fadf61541b83751e5d8a4270f837b3797bc9214e9730e1849ce72577"
    ],
-   "images/i_crop.jpg": [
-    112860,
-    "2517048f70b6e2b553e6bc3b3277d38c7506f1fcb5001306b48842ae80620172"
-   ],
    "images/i_envelope.jpg": [
     142490,
     "735169c5871035518699fcf553b6235268e56d57ef54a61f957d79a955cf9b57"
    ],
-   "images/i_keycard.jpg": [
-    83639,
-    "34ac072ba423d938d2c1db606b22ad990d146790645d42fede5b2db8ed3ed33c"
-   ],
    "images/i_polaroid.jpg": [
     201578,
     "e11245355afc07beaf459c1d2ae448b27b4eead374e0a9496382f447bd82b0ac"
-   ],
-   "images/i_wristband.jpg": [
-    93985,
-    "740520e1b3d780395f5e64d316fa4e7548cf5a5c4cf5373f43f7c635868ccd81"
    ],
    "images/island_closer.jpg": [
     201348,
@@ -1658,8 +1634,8 @@
     "ddd0b5f9b73cd1b68e2394906b5d78e06ee443ac8da8ec76a9822928c720d751"
    ],
    "world.json": [
-    89737,
-    "e9206ff050e77de9adc28fd8d6728e928165596ba8eea91ae79341442cfcd2cc"
+    83530,
+    "f59ab8e8c2579af1a3f930dbaf5352751ea6dd657597b2621aa159a5a6dbb7f3"
    ]
   }
  }
