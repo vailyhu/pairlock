@@ -1,6 +1,6 @@
 {
  "source": "https://huggingface.co/datasets/vaily/pair-lock-nsfw",
- "revision": "d6df7abc0aa3483cd24a353c8925006feba58242",
+ "revision": "52665c3690fbbd53812774aeb2e5418ccbd120a1",
  "games": {
   "a_modell": {
    "GAME.md": [
@@ -1302,8 +1302,8 @@
     "4f2f00c9722019c39002d813a7ebc66d13ed2255281ee5bc4748cf3ef95d532e"
    ],
    "game.json": [
-    6084,
-    "57a2d609eeec823fdeb603f41f8b2671b85f52956b7002068a9d4ffc0b1be41f"
+    6331,
+    "cd65570c4059f3900cefd809b0cdeac8b53543057232c23e2b3581182379582e"
    ],
    "icons/i_envelope.png": [
     74257,
@@ -1634,8 +1634,8 @@
     "ddd0b5f9b73cd1b68e2394906b5d78e06ee443ac8da8ec76a9822928c720d751"
    ],
    "world.json": [
-    83538,
-    "4dc4552a02d294dabe6f5e02f04aa0e44973c980d53608c07038409eb422920c"
+    83878,
+    "cd91da5fc61aefbbf77ef8f5b91e21ff769f8acd974f117f69de9d7b35482bf6"
    ]
   }
  }
